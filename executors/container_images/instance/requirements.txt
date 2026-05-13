@@ -11,7 +11,7 @@ requests
 sympy
 tavily-python
 statsmodels
-torch==2.4.1
+torch==2.8.0
 dowhy[causal-discovery]
 econml
 causalml
